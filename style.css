@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+main h1 {
+  font-size: 70px;
+  background-color: lightseagreen;
+  padding: 20px 70px;
+  color: white;
+  border-radius: 15px;
+}
+main button {
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+  font-weight: 900;
+  font-size: 18px;
+  padding: 10px 20px;
+  border-radius: 40px;
+  border: none;
+  background-color: rgb(0, 157, 255);
+  transition: 0.3s all;
+}
+main button:hover {
+  background-color: rgb(0, 91, 148);
+}
+main button:active {
+  transform: scale(0.7);
+}/*# sourceMappingURL=style.css.map */
